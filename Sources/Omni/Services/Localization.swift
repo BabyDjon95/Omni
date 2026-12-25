@@ -468,6 +468,14 @@ final class L10n: ObservableObject {
         "Сохранить скриншот": "Save screenshot",
         "Сохранено: %@": "Saved: %@",
         "Сохранено": "Saved",
+        // MARK: Поддержка
+        "Поддержать проект": "Support the project",
+        "Если Omni вам пригодился, спасибо можно отправить донатом:": "If Omni saves you time, you can say thanks with a donation:",
+        "USDT · сеть TRON (TRC20)": "USDT · TRON (TRC20) network",
+        "Скопировать адрес": "Copy address",
+        "Скопировано": "Copied",
+        "Исходный код и релизы": "Source code and releases",
+        "Открыть GitHub": "Open GitHub",
     ]
 }
 

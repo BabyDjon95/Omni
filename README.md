@@ -102,6 +102,19 @@ Sparkle, transcribe.cpp, and the speech models are covered by their own licenses
 
 Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
+## Support
+
+If Omni saves you time, you can thank the author with a crypto donation:
+
+**USDT — TRON (TRC20)**
+
+```
+TYxqG3D8a9diVj7omjuUaqahC6MgP3Pr6Q
+```
+
+> [!IMPORTANT]
+> Send only **USDT on the TRON (TRC20)** network. Donations are voluntary and non-refundable. Thank you!
+
 ## License
 
 [MIT](LICENSE) © 2026 Omni contributors

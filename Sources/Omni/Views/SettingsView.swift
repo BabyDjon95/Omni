@@ -126,6 +126,10 @@ struct SettingsView: View {
     @ObservedObject private var models = ModelManager.shared
     @ObservedObject private var l10n = L10n.shared
     @State private var isAccessibilityTrusted = AXIsProcessTrusted()
+    @State private var copiedSupportAddress = false
+
+    private static let supportUSDTAddress = "TYxqG3D8a9diVj7omjuUaqahC6MgP3Pr6Q"
+    private static let supportURL = URL(string: "https://github.com/BabyDjon95/Omni")!
     var engine: DictationEngine?
     var onBack: (() -> Void)? = nil
 
@@ -182,6 +186,7 @@ struct SettingsView: View {
                 modelSection
                 clipboardSection
                 screenshotSection
+                supportSection
                 systemSection
 
                 HStack {
@@ -412,6 +417,53 @@ struct SettingsView: View {
         section(L("Скриншоты")) {
             ScreenshotSaveLocationRow(settings: settings)
                 .padding(.vertical, 9)
+        }
+    }
+
+    private var supportSection: some View {
+        section(L("Поддержать проект")) {
+            VStack(alignment: .leading, spacing: 3) {
+                Text(L("Если Omni вам пригодился, спасибо можно отправить донатом:"))
+                    .font(.system(size: 13))
+                    .foregroundStyle(Design.textPrimary)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(L("USDT · сеть TRON (TRC20)"))
+                    .font(.system(size: 11))
+                    .foregroundStyle(Design.textFaint)
+            }
+            .padding(.top, 9)
+            .padding(.bottom, 6)
+            HStack(spacing: 8) {
+                Text(Self.supportUSDTAddress)
+                    .font(.system(size: 12, design: .monospaced))
+                    .foregroundStyle(Design.textPrimary)
+                    .textSelection(.enabled)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+                Spacer(minLength: 8)
+                Button(copiedSupportAddress ? L("Скопировано") : L("Скопировать адрес")) {
+                    NSPasteboard.general.clearContents()
+                    NSPasteboard.general.setString(Self.supportUSDTAddress, forType: .string)
+                    copiedSupportAddress = true
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
+                        copiedSupportAddress = false
+                    }
+                }
+                .buttonStyle(Design.SecondaryButtonStyle())
+            }
+            .padding(.bottom, 9)
+            divider
+            HStack {
+                Text(L("Исходный код и релизы"))
+                    .font(.system(size: 13))
+                    .foregroundStyle(Design.textPrimary)
+                Spacer()
+                Button(L("Открыть GitHub")) {
+                    NSWorkspace.shared.open(Self.supportURL)
+                }
+                .buttonStyle(Design.SecondaryButtonStyle())
+            }
+            .padding(.vertical, 9)
         }
     }
 

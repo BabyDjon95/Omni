@@ -102,6 +102,19 @@ Sparkle, transcribe.cpp и модели распознавания распро�
 
 Issues и pull requests приветствуются. См. [CONTRIBUTING.md](CONTRIBUTING.md) и [SECURITY.md](SECURITY.md).
 
+## Поддержать автора
+
+Если Omni вам пригодился, можно отблагодарить автора донатом в крипте:
+
+**USDT — сеть TRON (TRC20)**
+
+```
+TYxqG3D8a9diVj7omjuUaqahC6MgP3Pr6Q
+```
+
+> [!IMPORTANT]
+> Отправляйте только **USDT в сети TRON (TRC20)**. Донат добровольный и невозвратный. Спасибо!
+
 ## Лицензия
 
 [MIT](LICENSE) © 2026 Omni contributors
