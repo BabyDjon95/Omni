@@ -4,6 +4,8 @@
 
 Omni is a lightweight macOS menu-bar app that brings **voice dictation**, **clipboard history**, and a **screenshot editor** together — with on-device speech recognition and a privacy-first design.
 
+![Omni presentation](docs/presentation/slides/en/01-title.svg)
+
 ![Omni setup wizard](docs/screenshots/onboarding-en.png)
 
 ## Features
@@ -37,6 +39,16 @@ Omni is a lightweight macOS menu-bar app that brings **voice dictation**, **clip
 - Onboarding wizard with permission checks, model download, hotkey setup and dictation test.
 
 ![Omni settings](docs/screenshots/settings-en.png)
+
+## Presentation
+
+[Open the interactive slide deck](docs/presentation/index.html) (works locally or via GitHub Pages; arrow keys to navigate, EN/RU toggle in the toolbar). Slides: [English](docs/presentation/slides/en/) · [Русский](docs/presentation/slides/ru/).
+
+| | |
+|---|---|
+| ![Dictation](docs/presentation/slides/en/02-dictation.svg) | ![Clipboard](docs/presentation/slides/en/03-clipboard.svg) |
+| ![Screenshots](docs/presentation/slides/en/04-screenshots.svg) | ![Menu bar and palette](docs/presentation/slides/en/05-everywhere.svg) |
+| ![Privacy](docs/presentation/slides/en/06-privacy.svg) | ![Get started](docs/presentation/slides/en/07-get-started.svg) |
 
 ## Requirements
 

@@ -4,6 +4,8 @@
 
 Omni — лёгкое menu-bar приложение для macOS, которое объединяет **диктовку голосом**, **историю буфера обмена** и **редактор скриншотов**. Распознавание речи работает локально, приватность — на первом месте.
 
+![Презентация Omni](docs/presentation/slides/ru/01-title.svg)
+
 ![Мастер настройки Omni](docs/screenshots/onboarding-ru.png)
 
 ## Возможности
@@ -37,6 +39,16 @@ Omni — лёгкое menu-bar приложение для macOS, которое
 - Мастер настройки: проверка разрешений, загрузка модели, горячие клавиши, тестовая диктовка.
 
 ![Настройки Omni](docs/screenshots/settings-ru.png)
+
+## Презентация
+
+[Открыть интерактивную презентацию](docs/presentation/index.html) (работает локально и на GitHub Pages; стрелки для переключения, переключатель EN/RU в панели). Слайды: [English](docs/presentation/slides/en/) · [Русский](docs/presentation/slides/ru/).
+
+| | |
+|---|---|
+| ![Диктовка](docs/presentation/slides/ru/02-dictation.svg) | ![Буфер](docs/presentation/slides/ru/03-clipboard.svg) |
+| ![Скриншоты](docs/presentation/slides/ru/04-screenshots.svg) | ![Меню-бар и палитра](docs/presentation/slides/ru/05-everywhere.svg) |
+| ![Приватность](docs/presentation/slides/ru/06-privacy.svg) | ![Установка](docs/presentation/slides/ru/07-get-started.svg) |
 
 ## Требования
 

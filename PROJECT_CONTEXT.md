@@ -20,6 +20,7 @@
 - Бандл: `build/Omni.app`, executable `Omni`, виджет `OmniWidget.appex`, `CFBundleName/DisplayName = Omni`, `CFBundleLocalizations = [en, ru]`, `Resources/{en,ru}.lproj/InfoPlist.strings`. Bundle ID `com.omni.app`, widget `com.omni.app.widget`, App Group `group.com.omni.app`; ключи `omni.*`. Старые данные из `com.voxclip.app` переносятся `LegacyMigration` при первом запуске; TCC-разрешения для нового bundle id выдаются заново.
 - Сертификат локальной подписи: `Omni Dev` в `~/Library/Keychains/omni-dev.keychain-db` (самоподписанный); `build.sh` разблокирует keychain паролем из `OMNI_KEYCHAIN_PASSWORD` (если задан), иначе падает на ad-hoc. Публичный релиз — `scripts/release.sh` с Developer ID + notarization.
 - Публикация: `README.md` (EN) / `README.ru.md` (RU), `LICENSE` (MIT), `PRIVACY.md`, `NOTICE.md`, `CONTRIBUTING.md`, `SECURITY.md`, `docs/RELEASE_POST.md`, `docs/screenshots/`, `Tests/OmniTests`, `scripts/test.sh`, `.github/workflows/ci.yml`.
+- Презентация: `scripts/make_slides.py` генерирует 7 SVG-слайдов 1600×900 для EN/RU в `docs/presentation/slides/{en,ru}/` и `docs/social-preview.svg` (PNG 1280×640 — `docs/social-preview.png`); `docs/presentation/index.html` — автономный просмотрщик (стрелки/Space, EN/RU, fullscreen), `docs/presentation/README.md`; слайды встроены в оба README.
 
 ### Основное окно
 - Вкладки: **Диктовка / Буфер / Скриншот** (именно в единственном числе).
