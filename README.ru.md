@@ -2,6 +2,13 @@
 
 [English](README.md) | **Русский**
 
+[![Latest release](https://img.shields.io/github/v/release/BabyDjon95/Omni)](https://github.com/BabyDjon95/Omni/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Platform: macOS 15+](https://img.shields.io/badge/Platform-macOS%2015%2B-black.svg)](#требования)
+[![Downloads](https://img.shields.io/github/downloads/BabyDjon95/Omni/total)](https://github.com/BabyDjon95/Omni/releases)
+
+[![Download for macOS](https://img.shields.io/badge/Скачать%20для%20macOS-DMG%20%C2%B7%20ZIP-brightgreen?style=for-the-badge)](https://github.com/BabyDjon95/Omni/releases/latest)
+
 Omni — лёгкое menu-bar приложение для macOS, которое объединяет **диктовку голосом**, **историю буфера обмена** и **редактор скриншотов**. Распознавание речи работает локально, приватность — на первом месте.
 
 ![Презентация Omni](docs/presentation/slides/ru/01-title.svg)
