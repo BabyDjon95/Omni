@@ -476,6 +476,10 @@ final class L10n: ObservableObject {
         "Скопировано": "Copied",
         "Исходный код и релизы": "Source code and releases",
         "Открыть GitHub": "Open GitHub",
+        "Обратная связь": "Feedback",
+        "Нашли ошибку или есть идея? Напишите на GitHub — это помогает развитию Omni.": "Found a bug or have an idea? Tell us on GitHub — it helps Omni grow.",
+        "Сообщить об ошибке": "Report a bug",
+        "Предложить идею": "Suggest an idea",
     ]
 }
 

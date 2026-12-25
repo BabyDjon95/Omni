@@ -130,6 +130,8 @@ struct SettingsView: View {
 
     private static let supportUSDTAddress = "TYxqG3D8a9diVj7omjuUaqahC6MgP3Pr6Q"
     private static let supportURL = URL(string: "https://github.com/BabyDjon95/Omni")!
+    private static let bugReportURL = URL(string: "https://github.com/BabyDjon95/Omni/issues/new?template=bug_report.yml")!
+    private static let featureRequestURL = URL(string: "https://github.com/BabyDjon95/Omni/issues/new?template=feature_request.yml")!
     var engine: DictationEngine?
     var onBack: (() -> Void)? = nil
 
@@ -462,6 +464,28 @@ struct SettingsView: View {
                     NSWorkspace.shared.open(Self.supportURL)
                 }
                 .buttonStyle(Design.SecondaryButtonStyle())
+            }
+            .padding(.vertical, 9)
+            divider
+            VStack(alignment: .leading, spacing: 6) {
+                Text(L("Обратная связь"))
+                    .font(.system(size: 13))
+                    .foregroundStyle(Design.textPrimary)
+                Text(L("Нашли ошибку или есть идея? Напишите на GitHub — это помогает развитию Omni."))
+                    .font(.system(size: 11))
+                    .foregroundStyle(Design.textFaint)
+                    .fixedSize(horizontal: false, vertical: true)
+                HStack(spacing: 8) {
+                    Button(L("Сообщить об ошибке")) {
+                        NSWorkspace.shared.open(Self.bugReportURL)
+                    }
+                    .buttonStyle(Design.SecondaryButtonStyle())
+                    Button(L("Предложить идею")) {
+                        NSWorkspace.shared.open(Self.featureRequestURL)
+                    }
+                    .buttonStyle(Design.SecondaryButtonStyle())
+                }
+                .padding(.top, 2)
             }
             .padding(.vertical, 9)
         }

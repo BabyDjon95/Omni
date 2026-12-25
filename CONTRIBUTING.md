@@ -21,7 +21,10 @@ swift build          # debug build
 - **Secrets:** never commit certificates, keychain passwords, API keys, or personal paths. Local signing uses `Omni Dev`; release signing uses environment variables (`scripts/release.sh`).
 - **Models:** model metadata lives in `Sources/Omni/Services/ModelCatalog.swift`; include license and checksum for any new model.
 
-## Reporting bugs
+## Feedback, bugs and ideas
+
+- **Bug reports** and **feature requests** — use the issue templates on [GitHub Issues](https://github.com/BabyDjon95/Omni/issues/new/choose) (or the “Report a bug” / “Suggest an idea” buttons in Omni → Settings → Support).
+- **Questions and general discussion** — [GitHub Discussions](https://github.com/BabyDjon95/Omni/discussions).
 
 Please include:
 - macOS version and Mac model (Apple Silicon / Intel)

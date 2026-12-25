@@ -100,7 +100,7 @@ Sparkle, transcribe.cpp и модели распознавания распро�
 
 ## Участие
 
-Issues и pull requests приветствуются. См. [CONTRIBUTING.md](CONTRIBUTING.md) и [SECURITY.md](SECURITY.md).
+Issues и pull requests приветствуются. Нашли ошибку или есть идея? [Создайте issue](https://github.com/BabyDjon95/Omni/issues/new/choose) или начните [обсуждение](https://github.com/BabyDjon95/Omni/discussions). См. [CONTRIBUTING.md](CONTRIBUTING.md) и [SECURITY.md](SECURITY.md).
 
 ## Поддержать автора
 

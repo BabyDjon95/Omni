@@ -100,7 +100,7 @@ Sparkle, transcribe.cpp, and the speech models are covered by their own licenses
 
 ## Contributing
 
-Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+Issues and pull requests are welcome. Found a bug or have an idea? [Open an issue](https://github.com/BabyDjon95/Omni/issues/new/choose) or start a [discussion](https://github.com/BabyDjon95/Omni/discussions). See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
 ## Support
 

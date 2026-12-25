@@ -22,6 +22,11 @@
 - Публикация: `README.md` (EN) / `README.ru.md` (RU), `LICENSE` (MIT), `PRIVACY.md`, `NOTICE.md`, `CONTRIBUTING.md`, `SECURITY.md`, `docs/RELEASE_POST.md`, `docs/screenshots/`, `Tests/OmniTests`, `scripts/test.sh`, `.github/workflows/ci.yml`.
 - Презентация: `scripts/make_slides.py` генерирует 7 SVG-слайдов 1600×900 для EN/RU в `docs/presentation/slides/{en,ru}/` и `docs/social-preview.svg` (PNG 1280×640 — `docs/social-preview.png`); `docs/presentation/index.html` — автономный просмотрщик (стрелки/Space, EN/RU, fullscreen), `docs/presentation/README.md`; слайды встроены в оба README.
 
+### Обратная связь
+- `.github/ISSUE_TEMPLATE/bug_report.yml` и `feature_request.yml` — формы GitHub Issues; `.github/ISSUE_TEMPLATE/` читается GitHub автоматически.
+- `SettingsView.supportSection` — блок «Обратная связь»: кнопки «Сообщить об ошибке» (`issues/new?template=bug_report.yml`) и «Предложить идею» (`?template=feature_request.yml`), открываются через `NSWorkspace`.
+- GitHub Discussions пока выключены в настройках репозитория (Settings → Features → Discussions); ссылки на них уже есть в README/CONTRIBUTING.
+
 ### Донаты и поддержка
 - `README.md` / `README.ru.md` — секции `## Support` / `## Поддержать автора` (USDT TRON TRC20 `TYxqG3D8a9diVj7omjuUaqahC6MgP3Pr6Q`), `.github/FUNDING.yml`.
 - `SettingsView.supportSection` — адрес USDT TRC20, копирование в буфер (`NSPasteboard`), кнопка «Открыть GitHub»; строки в `Localization.swift` (блок «Поддержка»).
