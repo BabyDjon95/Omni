@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Omni</title>
+    <link>https://example.com/omni/appcast.xml</link>
+    <description>Omni updates</description>
+    <language>ru</language>
+    <item>
+      <title>Version 1.0</title>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://example.com/omni/Omni.zip"
+                 sparkle:version="1.0"
+                 sparkle:shortVersionString="1.0"
+                 sparkle:edSignature="REPLACE_WITH_GENERATE_APPCAST_SIGNATURE"
+                 length="0"
+                 type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>

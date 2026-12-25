@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "Omni uses the microphone for hotkey dictation.";
+"NSSpeechRecognitionUsageDescription" = "Omni recognizes your speech and adds punctuation.";
+"NSScreenCaptureUsageDescription" = "Omni takes screenshots for the annotation editor.";
+"NSAppleEventsUsageDescription" = "Omni pastes recognized text into the active input field.";

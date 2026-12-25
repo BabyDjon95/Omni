@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "Omni использует микрофон для диктовки по горячей клавише.";
+"NSSpeechRecognitionUsageDescription" = "Omni распознаёт вашу речь и расставляет знаки препинания.";
+"NSScreenCaptureUsageDescription" = "Omni делает скриншоты экрана для редактора аннотаций.";
+"NSAppleEventsUsageDescription" = "Omni вставляет распознанный текст в активное поле ввода.";

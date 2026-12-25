@@ -1,0 +1,22 @@
+# Build artifacts
+.build/
+build/
+DerivedData/
+.swiftpm/
+
+# Local backups / old app snapshots
+Backups/
+
+# macOS / Xcode
+.DS_Store
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Local signing material
+*.keychain-db
+*.p12
+*.mobileprovision
+
+# Logs
+*.log
